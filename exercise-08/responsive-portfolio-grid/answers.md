@@ -45,3 +45,5 @@ This rule is the one that changes the column layout from 4 to 2 on a medium widt
 
 This rule is the one that stops the featured card from making the phone layout too wide by limiting it under 560px and only having 1 card repeating per colum per row
 
+Added correction: The line that stops the featured card is actually grid-column: auto.
+

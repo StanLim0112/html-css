@@ -9,8 +9,12 @@ The `<article class="resource-card">` (starting from line 22 onwards), there are
 ## 3. What does `1fr` mean in this grid?
 It will allocate an equal sizing or width to a grid or item. For example if the panel size has a width of 1000px and the grid/box has a property and value of "grid-template-columns: repeat(3, 1fr);" means the layout will be split into 3 grid/box with an equal sizing of 333.33px each
 
+Added correction: A small detail: the browser takes away the gaps first. With gap: 24px, the two gaps use 48px, so each column is (1000 - 48) / 3 = 317.33px. (To be precise)
+
 ## 4. Why does the highlighted card need a reset in the phone media query?
 Without the reset, the browser itself will still ask to span to two columns for the cards itself. So a reset will allow the browser to read the later CSS rule and allow it to be resetted to the phone media query's viewport size. This will show up as just 1 column each per row
+
+Added correction: It's the highlighted card that asks for two columns, not the browser 
 
 ## 5. Why must you test the same page at more than one width of the browser window?
 Because everyone's using different devices in this day and age, those devices can range from tv sized screen, laptops, tablets, mobile phones, and etc. Those devices all have different viewing size and different browser width. So it is a good practice to make sure the browser/page I'm creating will fit all devices without any hiccups or issues
