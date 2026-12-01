@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stanley's Portfolio</title>
+    <link rel="stylesheet" href="vendor/bootstrap-5.3.9/css/bootstrap.min.css">
+    <link rel="stylesheet" href="custom.css">
+    <script defer src="vendor/bootstrap-5.3.9/js/bootstrap.bundle.min.js"></script>
+    <script defer src="nav.js"></script>
+</head>
+
+<body>
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg fixed-top" data-bs-theme="dark">
+        <div class="container">
+
+            <!-- Brand -->
+            <a class="navbar-brand fw-bold" href="#home">
+                STANLEY.
+            </a>
+
+            <!-- Mobile size icon -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#myNavbar"
+                aria-controls="myNavbar" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Navigation Links -->
+            <div class="collapse navbar-collapse" id="myNavbar">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#experiences">Experiences</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#skills">Skills</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO/NAME -->
+    <header id="home" class="hero-section">
+        <div class="container hero-content">
+            <p class="hero-subtitle">WELCOME TO MY PORTFOLIO</p>
+            <h1>
+                HI, I'M <span>STANLEY</span>
+            </h1>
+            <p class="hero-description">
+                Software Engineer | Web Developer | Tourism Coordinator
+            </p>
+            <a href="#about" class="btn btn-outline-light hero-btn">
+                DISCOVER MORE
+            </a>
+        </div>
+    </header>
+
+    <!-- ABOUT -->
+    <section id="about" class="content-section">
+        <div class="container py-5">
+            <div class="row align-items-center g-3 g-lg-5">
+                <div class="col-12 col-md-6">
+                    <h2>About me</h2>
+                    <p>
+                        I used to be passionate about computer science and technology, but ever since I graduated,
+                        my views
+                        shifted
+                        into travelling. After being in the tourism industry, I am ready to continue pursuing my
+                        original profession with upgraded skills that I can bring to the industry.
+                    </p>
+
+                    <div class="aboutBtns">
+                        <a class="btn" href="aboutMe1">Software</a>
+                        <a class="btn" href="aboutMe2">Tourism</a>
+                    </div>
+                </div>
+                <div class="aboutMeImage col-12 col-md-6">
+                    <img src="images/merged-image.jpeg" alt="A merged image about tourism and software engineering">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- EXPERIENCES -->
+    <section id="experiences" class="content-section bg-light">
+        <div class="container py-4">
+            <div class="expIntro text-center">
+                <h2>Experiences</h2>
+                <p>A little bit about my previous job experiences</p>
+            </div>
+            <div class="expList row row-cols-1 row-cols-md-3 g-4">
+                <div class="col">
+                    <article class="expItem">
+                        <h3>Junior Dev</h3>
+                        <p>Assisted with bug fixing as well as coming up with ideas for new features</p>
+                    </article>
+                </div>
+                <div class="col">
+                    <article class="expItem">
+                        <h3>Tech Support</h3>
+                        <p>Helped users with tech related issues and assisted with hardware problems</p>
+                    </article>
+                </div>
+                <div class="col">
+                    <article class="expItem">
+                        <h3>Tour Coordinator/Leader</h3>
+                        <p>Organized trip itinerary as well as managing a tour group in overseas countries</p>
+                    </article>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SKILLS/QUALITIES -->
+    <section id="skills" class="content-section">
+        <div class="container py-lg-3">
+            <div class="row align-items-center g-4">
+                <div class="col-12 col-lg-4 skillQualitiesIntro">
+                    <h2>Skills/Qualities</h2>
+                    <p>These are all the extra skill and qualities that I possess and have collected throughout my life
+                    </p>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <p>&copy; 2026 Stanley. All Rights Reserved.</p>
+    </footer>
+</body>
+
+</html>

@@ -1,0 +1,135 @@
+/* Added scroll-behavior for section scrolling purpose, to make it smooth scroll to target instead of jumping */
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* THIS PART I HAD HELP FROM AI JUST FOR NAVBAR DECORATION PURPOSES + SEARCHED GOOGLE/DOCUMENTS*/
+/* NAVBAR */
+.navbar {
+    padding: 20px 0;
+    background: transparent;
+    transition: background-color 0.4s ease,
+                padding 0.4s ease,
+                backdrop-filter 0.4s ease;
+}
+
+/* THIS PART I HAD HELP FROM AI JUST FOR NAVBAR DECORATION PURPOSES + SEARCHED GOOGLE/DOCUMENTS*/
+/* Navbar after scrolling */
+.navbar.scrolled {
+    background: rgba(15, 15, 15, 0.85);
+    backdrop-filter: blur(12px);
+    padding: 12px 0;
+    box-shadow: 0 2px 15px rgba(0, 0, 0, 0.15);
+}
+
+/* Navbar brand */
+.navbar-brand {
+    letter-spacing: 2px;
+    font-size: 1.3rem;
+}
+
+/* Navigation links */
+.navbar .nav-link {
+    color: white;
+    margin-left: 20px;
+    transition: color 0.3s ease;
+}
+
+.navbar .nav-link:hover {
+    color: #c5c5c5;
+}
+
+/* HAD HELP FROM AI ON THIS PART FOR THE BACKGROUND IMAGE */
+/* HERO SECTION */
+.hero-section {
+    min-height: 100vh;
+    background:
+        linear-gradient(
+            rgba(0, 0, 0, 0.45),
+            rgba(0, 0, 0, 0.45)
+        ),
+        url("images/background-image.jpeg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    color: white;
+    text-align: center;
+}
+
+/* Hero content */
+.hero-content {
+    padding-top: 80px;
+}
+
+.hero-subtitle {
+    letter-spacing: 5px;
+    font-size: 0.9rem;
+    margin-bottom: 20px;
+}
+
+.hero-section h1 {
+    font-size: clamp(2.5rem, 7vw, 6rem);
+    font-weight: 800;
+    letter-spacing: 3px;
+}
+
+.hero-section h1 span {
+    color: #d6c3a5;
+}
+
+.hero-description {
+    font-size: 1.1rem;
+    letter-spacing: 2px;
+    margin-top: 15px;
+}
+
+.hero-btn {
+    padding: 12px 30px;
+    margin-top: 20px;
+    letter-spacing: 2px;
+    border-radius: 0;
+}
+
+/* CONTENT SECTIONS */
+.content-section {
+    min-height: 400px;
+    padding: 50px 0;
+}
+
+.content-section h2 {
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+
+/* FOOTER */
+.footer {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.footer p {
+    margin: 0;
+}
+
+/* Top part is done before 1/12/2026 */
+
+.aboutMeImage img{
+    width: 100%;
+    max-height: 400px;
+    border-radius: 1.5rem;
+    object-fit: cover;
+}
