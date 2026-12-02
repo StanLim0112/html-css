@@ -127,9 +127,112 @@ body {
 
 /* Top part is done before 1/12/2026 */
 
-.aboutMeImage img{
+/* ABOUT SECTION */
+.section-eyebrow {
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 4px;
+    color: #9e8a6c;
+}
+
+.about-text {
+    line-height: 1.8;
+    font-size: 1rem;
+}
+
+.about-btn-primary,
+.about-btn-secondary {
+    padding: 12px 28px;
+    font-size: 0.85rem;
+    letter-spacing: 2px;
+    border-radius: 0;
+    transition: all 0.3s ease;
+}
+
+.about-btn-primary {
+    background-color: #111;
+    border: 1px solid #111;
+    color: #ffffff;
+}
+
+.about-btn-primary:hover {
+    background-color: #d6c3a5;
+    border-color: #d6c3a5;
+    color: #111;
+}
+
+.about-btn-secondary {
+    background-color: transparent;
+    border: 1px solid #111;
+    color: #111;
+}
+
+.about-btn-secondary:hover {
+    background-color: #111;
+    color: #ffffff;
+}
+
+.aboutMeImage img {
     width: 100%;
-    max-height: 400px;
-    border-radius: 1.5rem;
+    max-height: 420px;
+    border-radius: 0;
     object-fit: cover;
+    border: 1px solid #e5e5e5;
+}
+
+/* EXPERIENCES SECTION */
+.expItem {
+    background-color: #ffffff;
+    border: 1px solid #e5e5e5;
+    border-top: 3px solid #111;
+    border-radius: 0;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.expItem:hover {
+    transform: translateY(-4px);
+    border-top-color: #d6c3a5;
+}
+
+.exp-number {
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 3px;
+    color: #9e8a6c;
+}
+
+.expItem h3 {
+    letter-spacing: 1.5px;
+}
+
+.expItem p {
+    line-height: 1.75;
+    font-size: 0.95rem;
+}
+
+/* SKILLS / QUALITIES SECTION */
+.skillQualitiesCard {
+    min-height: 96px;
+    background-color: #ffffff;
+    border: 1px solid #e5e5e5;
+    border-radius: 0;
+    transition: background-color 0.3s ease, border-color 0.3s ease, color 0.3s ease;
+}
+
+.skillQualitiesCard h3 {
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #111;
+    transition: color 0.3s ease;
+}
+
+.skillQualitiesCard:hover {
+    background-color: #111;
+    border-color: #111;
+}
+
+.skillQualitiesCard:hover h3 {
+    color: #d6c3a5;
 }
