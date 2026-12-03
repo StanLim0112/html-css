@@ -11,41 +11,53 @@
 </head>
 
 <!-- NOTE: USED AI TO MATCH THE STYLING TO THE ORIGINAL INDEX.HTML -->
+
 <body class="d-flex flex-column min-vh-100">
-    <!-- NAVBAR -->
-    <nav class="navbar navbar-expand-lg scrolled sticky-top" data-bs-theme="dark">
-        <div class="container">
+    <header>
+        <!-- NAVBAR -->
+        <nav class="navbar scrolled navbar-expand-lg sticky-top" data-bs-theme="dark">
+            <div class="container">
 
-            <!-- Brand -->
-            <a class="navbar-brand fw-bold" href="index.html#home">
-                STANLEY.
-            </a>
+                <!-- Brand -->
+                <a class="navbar-brand fw-bold" href="index.html#home">
+                    STANLEY.
+                </a>
 
-            <!-- Mobile size icon -->
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#myNavbar"
-                aria-controls="myNavbar" aria-expanded="false" aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-            </button>
+                <!-- Mobile size icon -->
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#myNavbar"
+                    aria-controls="myNavbar" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
 
-            <!-- Navigation Links -->
-            <div class="collapse navbar-collapse" id="myNavbar">
-                <ul class="navbar-nav ms-auto">
-                    <li class="nav-item">
-                        <a class="nav-link active" href="index.html#home">Home</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="index.html#about">About</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="index.html#experiences">Experiences</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="index.html#skills">Skills</a>
-                    </li>
-                </ul>
+                <!-- Navigation Links -->
+                <div class="collapse navbar-collapse" id="myNavbar">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html#home">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html#about">About</a>
+                        </li>
+                        <!-- DROPDOWN HAD THE HELP OF AI -->
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle active" href="#experiences" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">
+                                Experiences
+                            </a>
+                            <ul class="dropdown-menu dropdown-menu-end">
+                                <li><a class="dropdown-item" href="index.html#experiences">All Experiences</a></li>
+                                <li><a class="dropdown-item" href="aboutSoftware.html">Software</a></li>
+                                <li><a class="dropdown-item" href="aboutTourism.html">Tourism</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html#skills">Skills</a>
+                        </li>
+                    </ul>
+                </div>
             </div>
-        </div>
-    </nav>
+        </nav>
+    </header>
 
     <main class="flex-grow-1">
         <section id="computerExp" class="content-section">
@@ -54,16 +66,15 @@
                 <div class="mb-4 mb-lg-5">
                     <a class="btn about-btn-secondary mb-4" href="index.html#about">&larr; BACK TO PORTFOLIO</a>
                     <p class="section-eyebrow mb-2">SOFTWARE ENGINEERING</p>
-                    <h1 class="display-5 fw-bold text-uppercase mb-0" style="letter-spacing: 3px;">
+                    <h1 class="display-5 fw-bold text-uppercase mb-0">
                         My Professional Experience
                     </h1>
                 </div>
 
                 <!-- Two-Column Editorial Split -->
                 <div class="row g-4 g-lg-5 align-items-start">
-                    <div class="col-12 col-lg-5 aboutMeImage">
-                        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=1200"
-                            alt="Software developer working on a computer">
+                    <div class="col-12 col-lg-5 about-me-image">
+                        <img src="images/software.jpeg" alt="Software developer working on a computer">
                     </div>
 
                     <!-- Right Column: Narrative & Experience List -->
@@ -85,10 +96,10 @@
                         </p>
 
                         <!-- Architectural List Box -->
-                        <div class="expItem p-4">
+                        <div class="exp-item p-4">
                             <span class="exp-number d-block mb-2">CORE FOCUS</span>
                             <h3 class="h6 text-uppercase fw-bold mb-3">Areas of Experience</h3>
-                            <ul class="list-unstyled mb-0 gap-2 text-secondary">
+                            <ul class="list-unstyled mb-0 d-grid gap-2 text-secondary">
                                 <li><span class="fw-bold text-dark me-2">—</span> Software Development and Programming
                                 </li>
                                 <li><span class="fw-bold text-dark me-2">—</span> Technical Support and Troubleshooting
@@ -108,8 +119,26 @@
 
     <!-- FOOTER -->
     <footer class="footer mt-auto">
-        <p>&copy; 2026 Stanley. All Rights Reserved.</p>
+        <div class="container py-4">
+
+            <h5 class="footer-title">CONTACT ME</h5>
+
+            <div class="footer-links d-flex justify-content-center flex-wrap gap-4 mb-4">
+                <a href="mailto:stanley9199@gmail.com">EMAIL ME</a>
+
+                <a href="#" target="_blank"
+                    rel="noopener noreferrer">INSTAGRAM</a>
+
+                <a href="https://www.linkedin.com/in/stanley-lim-8417361b2/" target="_blank"
+                    rel="noopener noreferrer">LINKEDIN</a>
+            </div>
+
+            <div class="footer-divider"></div>
+
+            <p class="footer-copyright">
+                &copy; 2026 Stanley. All Rights Reserved.
+            </p>
+        </div>
     </footer>
 </body>
-
 </html>

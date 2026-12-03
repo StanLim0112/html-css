@@ -4,7 +4,6 @@ html {
 }
 
 body {
-    margin: 0;
     font-family: Arial, sans-serif;
 }
 
@@ -50,8 +49,9 @@ body {
     min-height: 100vh;
     background:
         linear-gradient(
-            rgba(0, 0, 0, 0.45),
-            rgba(0, 0, 0, 0.45)
+            rgba(0, 0, 0, 0.65) 0%,
+            rgba(0, 0, 0, 0.45) 30%,
+            rgba(0, 0, 0, 0.45) 100%
         ),
         url("images/background-image.jpeg");
 
@@ -61,7 +61,6 @@ body {
     display: flex;
     align-items: center;
     justify-content: center;
-    position: relative;
     color: white;
     text-align: center;
 }
@@ -106,6 +105,7 @@ body {
     padding: 50px 0;
 }
 
+.content-section h1, 
 .content-section h2 {
     font-weight: bold;
     letter-spacing: 3px;
@@ -114,7 +114,7 @@ body {
 
 
 /* FOOTER */
-.footer {
+/* .footer {
     background: #111;
     color: white;
     text-align: center;
@@ -123,7 +123,7 @@ body {
 
 .footer p {
     margin: 0;
-}
+} */
 
 /* Top part is done before 1/12/2026 */
 
@@ -132,7 +132,7 @@ body {
     font-size: 0.8rem;
     font-weight: 700;
     letter-spacing: 4px;
-    color: #9e8a6c;
+    color: #7c6a4f;
 }
 
 .about-text {
@@ -172,24 +172,21 @@ body {
     color: #ffffff;
 }
 
-.aboutMeImage img {
+.about-me-image img {
     width: 100%;
-    max-height: 420px;
-    border-radius: 0;
     object-fit: cover;
     border: 1px solid #e5e5e5;
 }
 
 /* EXPERIENCES SECTION */
-.expItem {
+.exp-item {
     background-color: #ffffff;
     border: 1px solid #e5e5e5;
     border-top: 3px solid #111;
-    border-radius: 0;
     transition: transform 0.3s ease, border-color 0.3s ease;
 }
 
-.expItem:hover {
+.exp-item:hover {
     transform: translateY(-4px);
     border-top-color: #d6c3a5;
 }
@@ -198,28 +195,44 @@ body {
     font-size: 0.85rem;
     font-weight: 700;
     letter-spacing: 3px;
-    color: #9e8a6c;
+    color: #7c6a4f;
 }
 
-.expItem h3 {
+.exp-item h3 {
     letter-spacing: 1.5px;
 }
 
-.expItem p {
+.exp-item p {
     line-height: 1.75;
     font-size: 0.95rem;
 }
 
 /* SKILLS / QUALITIES SECTION */
-.skillQualitiesCard {
+/* GRID */
+.skill-qualities-list {
+    display: grid;
+    grid-template-columns: repeat(1, minmax(0, 1fr));
+    gap: 1rem;
+    width: 100%;
+}
+
+@media (min-width: 768px) {
+    .skill-qualities-list {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+.skill-qualities-card {
     min-height: 96px;
     background-color: #ffffff;
     border: 1px solid #e5e5e5;
-    border-radius: 0;
-    transition: background-color 0.3s ease, border-color 0.3s ease, color 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.3s ease, border-color 0.3s ease;
 }
 
-.skillQualitiesCard h3 {
+.skill-qualities-card h3 {
     font-size: 0.85rem;
     font-weight: 700;
     letter-spacing: 2px;
@@ -228,11 +241,116 @@ body {
     transition: color 0.3s ease;
 }
 
-.skillQualitiesCard:hover {
+.skill-qualities-card:hover {
     background-color: #111;
     border-color: #111;
 }
 
-.skillQualitiesCard:hover h3 {
+.skill-qualities-card:hover h3 {
     color: #d6c3a5;
+}
+
+/* THIS WAS BROUGHT DOWN FROM THE TOP */
+/* FOOTER */
+.footer {
+    background-color: #111;
+    color: #ffffff;
+    text-align: center;
+    padding: 35px 0 20px;
+}
+
+/* THIS PART ONWRADS HAD HELP FROM AI FOR STYLING */
+/* Footer heading */
+.footer-title {
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 4px;
+    color: #d6c3a5;
+    margin-bottom: 25px;
+}
+
+/* Footer links */
+.footer-links a {
+    color: #ffffff;
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+    color: #d6c3a5;
+}
+
+/* Footer divider */
+.footer-divider {
+    width: 100%;
+    height: 1px;
+    background-color: rgba(255, 255, 255, 0.15);
+    margin-bottom: 20px;
+}
+
+/* Copyright text */
+.footer-copyright {
+    font-size: 0.75rem;
+    letter-spacing: 1px;
+    color: #999;
+    margin: 0;
+}
+
+/* AI IS USED FOR MATCHING THE STYLE OF THE DROPDOWN */
+/* NAVBAR DROPDOWN */
+.navbar .dropdown-menu {
+    background-color: rgba(15, 15, 15, 0.95);
+    border: 1px solid #2b2b2b;
+    border-radius: 0;
+}
+
+.navbar .dropdown-item {
+    color: #ffffff;
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+    padding: 10px 20px;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.navbar .dropdown-item:hover,
+.navbar .dropdown-item:focus {
+    background-color: #1f1f1f;
+    color: #d6c3a5;
+}
+
+/* Mobile dropdown nesting inside hamburger menu */
+@media (max-width: 991.98px) {
+    .navbar-collapse {
+        background: rgba(15, 15, 15, 0.95);
+        padding: 1rem;
+        margin-top: 0.75rem;
+    }
+
+    .navbar .dropdown-menu {
+        background-color: transparent;
+        border: none;
+        border-left: 1px solid #d6c3a5;
+        margin-left: 20px;
+        margin-top: 0;
+        padding: 0;
+    }
+}
+
+/* ADDED THIS PART TO FIX HEIGHT ISSUES NOT BEING THE SAME DUE TO IMAGES NOT SAME RATIO */
+/* HOBBIES */
+.hobby-card-img img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    display: block;
+}
+
+/* ADDED ACTIVE STYLING FOR THE HIGHLIGHT (TO SHOW WHAT PAGE USER IS ON) */
+.navbar .nav-link.active,
+.navbar .dropdown-item.active {
+    color: #d6c3a5;
+    background-color: transparent;
 }
