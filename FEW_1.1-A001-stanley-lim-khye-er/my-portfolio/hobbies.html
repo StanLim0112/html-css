@@ -13,9 +13,13 @@
 <!-- NOTE: USED AI TO MATCH THE STYLING TO THE ORIGINAL INDEX.HTML -->
 
 <body class="d-flex flex-column min-vh-100">
+    <!-- AI-assisted: Skip link for keyboard and screen reader accessibility -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
     <header>
         <!-- NAVBAR -->
-        <nav class="navbar scrolled navbar-expand-lg sticky-top" data-bs-theme="dark">
+        <!-- AI-assisted: Added aria-label for primary navigation landmark -->
+        <nav class="navbar scrolled navbar-expand-lg sticky-top" data-bs-theme="dark" aria-label="Primary navigation">
             <div class="container">
 
                 <!-- Brand -->
@@ -36,7 +40,7 @@
                             <a class="nav-link" href="index.html#home">Home</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link active" href="index.html#about">About</a>
+                            <a class="nav-link active" aria-current="page" href="index.html#about">About</a>
                         </li>
                         <!-- DROPDOWN HAD THE HELP OF AI -->
                         <li class="nav-item dropdown">
@@ -59,7 +63,7 @@
         </nav>
     </header>
 
-    <main class="flex-grow-1">
+    <main id="main-content" class="flex-grow-1">
         <section id="hobbies" class="content-section">
             <div class="container py-4">
                 <!-- INFO-->

@@ -13,9 +13,13 @@
 <!-- NOTE: USED AI TO MATCH THE STYLING TO THE ORIGINAL INDEX.HTML -->
 
 <body class="d-flex flex-column min-vh-100">
+    <!-- AI-assisted: Skip link for keyboard and screen reader accessibility -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
     <header>
         <!-- NAVBAR -->
-        <nav class="navbar scrolled navbar-expand-lg sticky-top" data-bs-theme="dark">
+        <!-- AI-assisted: Added aria-label for primary navigation landmark -->
+        <nav class="navbar scrolled navbar-expand-lg sticky-top" data-bs-theme="dark" aria-label="Primary navigation">
             <div class="container">
 
                 <!-- Brand -->
@@ -46,7 +50,8 @@
                             </a>
                             <ul class="dropdown-menu dropdown-menu-end">
                                 <li><a class="dropdown-item" href="index.html#experiences">All Experiences</a></li>
-                                <li><a class="dropdown-item" href="aboutSoftware.html">Software</a></li>
+                                <li><a class="dropdown-item active" aria-current="page"
+                                        href="aboutSoftware.html">Software</a></li>
                                 <li><a class="dropdown-item" href="aboutTourism.html">Tourism</a></li>
                             </ul>
                         </li>
@@ -59,7 +64,7 @@
         </nav>
     </header>
 
-    <main class="flex-grow-1">
+    <main id="main-content" class="flex-grow-1">
         <section id="computerExp" class="content-section">
             <div class="container py-4">
                 <!-- Back Link & Page Header -->
@@ -126,8 +131,7 @@
             <div class="footer-links d-flex justify-content-center flex-wrap gap-4 mb-4">
                 <a href="mailto:stanley9199@gmail.com">EMAIL ME</a>
 
-                <a href="#" target="_blank"
-                    rel="noopener noreferrer">INSTAGRAM</a>
+                <a href="#" target="_blank" rel="noopener noreferrer">INSTAGRAM</a>
 
                 <a href="https://www.linkedin.com/in/stanley-lim-8417361b2/" target="_blank"
                     rel="noopener noreferrer">LINKEDIN</a>
@@ -141,4 +145,5 @@
         </div>
     </footer>
 </body>
+
 </html>

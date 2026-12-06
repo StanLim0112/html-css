@@ -16,9 +16,13 @@
 <!-- Added these classes to stretch the minimum height of the content so footer doesn't have white space below -->
 
 <body class="d-flex flex-column min-vh-100">
+    <!-- AI-assisted: Skip link for keyboard and screen reader accessibility -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
     <header>
         <!-- NAVBAR -->
-        <nav class="navbar navbar-expand-lg fixed-top" data-bs-theme="dark">
+        <!-- AI-assisted: Added aria-label for primary navigation landmark -->
+        <nav class="navbar navbar-expand-lg fixed-top" data-bs-theme="dark" aria-label="Primary navigation">
             <div class="container">
 
                 <!-- Brand -->
@@ -36,7 +40,7 @@
                 <div class="collapse navbar-collapse" id="myNavbar">
                     <ul class="navbar-nav ms-auto">
                         <li class="nav-item">
-                            <a class="nav-link active" href="index.html#home">Home</a>
+                            <a class="nav-link active" aria-current="page" href="index.html#home">Home</a>
                         </li>
                         <li class="nav-item">
                             <a class="nav-link" href="index.html#about">About</a>
@@ -62,7 +66,7 @@
         </nav>
     </header>
 
-    <main>
+    <main id="main-content">
         <!-- HERO/NAME -->
         <section id="home" class="hero-section">
             <div class="container hero-content">
@@ -210,8 +214,7 @@
             <div class="footer-links d-flex justify-content-center flex-wrap gap-4 mb-4">
                 <a href="mailto:stanley9199@gmail.com">EMAIL ME</a>
 
-                <a href="#" target="_blank"
-                    rel="noopener noreferrer">INSTAGRAM</a>
+                <a href="#" target="_blank" rel="noopener noreferrer">INSTAGRAM</a>
 
                 <a href="https://www.linkedin.com/in/stanley-lim-8417361b2/" target="_blank"
                     rel="noopener noreferrer">LINKEDIN</a>
