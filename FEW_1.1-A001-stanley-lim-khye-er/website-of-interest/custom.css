@@ -1,12 +1,19 @@
 :root {
-    --bg-main: #FAF9F6;       /* Warm Alabaster */
-    --bg-surface: #F0EFEA;    /* Soft Limestone */
-    --color-primary: #16423C; /* Deep Rainforest Emerald */
-    --color-accent: #A84E34;  /* Deep Peranakan Terracotta (WCAG AA compliant) */
-    --text-main: #24292E;     /* Charcoal Ink */
-    --text-muted: #5A626A;    /* Muted Slate */
+    --bg-main: #FAF9F6;
+    /* Warm Alabaster */
+    --bg-surface: #F0EFEA;
+    /* Soft Limestone */
+    --color-primary: #16423C;
+    /* Deep Rainforest Emerald */
+    --color-accent: #A84E34;
+    /* Deep Peranakan Terracotta (WCAG AA compliant) */
+    --text-main: #24292E;
+    /* Charcoal Ink */
+    --text-muted: #5A626A;
+    /* Muted Slate */
     --border-subtle: #E2E0D8;
 }
+
 /* Initial color scheme draft (still thinking) */
 /* Had to repick color scheme but it will still be similar to original (AI USAGE) */
 /* Wanted to try out root function in this project */
@@ -71,7 +78,9 @@ footer {
 /* Will use AI's help for the rest */
 
 /* Typography & Eyebrows */
-h1, h2, h3 {
+h1,
+h2,
+h3 {
     color: var(--color-primary);
     font-weight: 700;
 }
@@ -117,17 +126,44 @@ h1, h2, h3 {
     max-height: 420px;
 }
 
+/* EDITED THIS SECTION FOR Q&A */
 /* FOR GRID BUT I'M USING BOOTSTRAP "d-grid" */
 .destinations-grid {
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(4, 1fr);
     gap: 1.5rem;
 }
 
-@media (max-width: 767.98px) {
+/* @media (max-width: 760.98px) {
+    .destinations-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+} */
+
+/* To control devices max width, essentially to detect if a browser is below 820px it will change to 2 grid */
+@media (max-width: 1033px) {
+    .destinations-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Same thing but for smaller pixel size */
+@media (max-width: 560px) {
     .destinations-grid {
         grid-template-columns: 1fr;
     }
+
+    .guide-card {
+        grid-column: auto;
+    }
 }
+
+
+/* 767.98 */
+/* @media (max-width: 767.98px) {
+    .destinations-grid {
+        grid-template-columns: 1fr;
+    }
+} */
 
 /* Cards (Destinations & Food) */
 .guide-card {
@@ -166,7 +202,7 @@ h1, h2, h3 {
     font-size: 0.92rem;
 }
 
-.guide-card ul li + li {
+.guide-card ul li+li {
     margin-top: 0.35rem;
 }
 
@@ -180,7 +216,7 @@ h1, h2, h3 {
 }
 
 /* Travel Guide List & Form */
-.guide-list li + li {
+.guide-list li+li {
     margin-top: 0.75rem;
 }
 
