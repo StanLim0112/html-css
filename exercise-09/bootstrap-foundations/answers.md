@@ -6,6 +6,8 @@ This combines two bootstrap style to the classes respectively. Essentially "btn"
 ## 2. Why does this lesson load Bootstrap before `custom.css`?
 Essentially this is to make sure custom.css is able to overwrite bootstrap css every single time. For example, if bootstrap default font color is white and my custom.css is to set the font color to black, the custom.css rule will be the one that loads in the final page. Hence, the font being black
 
+Correction: The later file only wins when two rules select the same element, sets the same property, and have equally specific selectors rule. Essentially only later file will win unless the rule selector is more specific
+
 ## 3. What are the three main layers in the nesting pattern of the Bootstrap grid?
 The three main layers in all nesting pattern of a bootstrap grid is always container > row > column. If there is another need for a grid in a grid, there is no need to create a container parent anymore, only row > column is needed as long it is still under the container.
 
